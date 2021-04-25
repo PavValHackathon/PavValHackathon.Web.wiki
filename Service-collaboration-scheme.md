@@ -1,3 +1,6 @@
 ### Service collaboration
 
-![Alt text here](images/Service-collaboration-scheme.png)
+![](images/Service-collaboration-scheme.png)
+
+### Service infrastructure
+![](images/service-infrastructure.svg)
