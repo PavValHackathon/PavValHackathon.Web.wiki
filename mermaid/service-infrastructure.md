@@ -1,3 +1,4 @@
+```mermaid
 classDiagram
     Controller <-- ICommandExecutor
     Controller <-- IQueryExecutor
@@ -32,3 +33,4 @@ classDiagram
         Map(~TFrom~ from, ~TTo~ to) ~TTo~
         Map(~TFrom~ from) ~TTo~
     }
+```
